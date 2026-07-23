@@ -1,6 +1,7 @@
 name: Build Vote
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
