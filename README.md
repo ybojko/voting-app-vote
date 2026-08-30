@@ -2,6 +2,8 @@
 
 Python frontend для голосування. Частина Docker Voting App.
 
+> Цей рядок доданий у навчальній гілці `learn/git-team-demo` для демонстрації командного workflow.
+
 ## Сервіс
 
 - Мова: Python (Flask)
